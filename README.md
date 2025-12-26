@@ -36,3 +36,17 @@ Author Information
 ------------------
 
 An optional section for the role authors to include contact information, or a website (HTML is not allowed).
+
+-----------------
+#summary
+This Ansible role prepares Ubuntu nodes to run Kubernetes.
+
+It installs the containerd runtime, disables swap, configures required kernel modules and sysctl parameters, and installs Kubernetes tools including kubeadm, kubelet, and kubectl.
+
+The role does not create or join a Kubernetes cluster. It only prepares the system so it is ready for kubeadm init or kubeadm join.
+
+Supported Ubuntu versions:
+- 20.04 (focal)
+- 22.04 (jammy)
+- 24.04 (noble)
+
