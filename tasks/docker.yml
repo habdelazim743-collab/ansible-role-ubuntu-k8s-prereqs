@@ -1,0 +1,19 @@
+- name: Install dependencies
+  apt:
+    name:
+      - ca-certificates
+      - curl
+      - gnupg
+    update_cache: yes
+
+- name: Install containerd
+  apt:
+    name: containerd
+    state: present
+
+- name: Enable containerd
+  systemd:
+    name: containerd
+    enabled: yes
+    state: started
+

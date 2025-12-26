@@ -1,0 +1,8 @@
+---
+# defaults file for ubuntu_k8s_prereqs
+docker_package: docker-ce
+k8s_packages:
+  - kubelet
+  - kubeadm
+  - kubectl
+

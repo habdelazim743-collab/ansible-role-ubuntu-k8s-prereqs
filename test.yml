@@ -1,0 +1,5 @@
+- hosts: managed
+  become: yes
+  roles:
+    - ubuntu_k8s_prereqs
+

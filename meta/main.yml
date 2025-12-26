@@ -1,0 +1,11 @@
+galaxy_info:
+  role_name: ubuntu_k8s_prereqs
+  author: hussein abdelazim
+  description: Install Docker and Kubernetes prerequisites on Ubuntu
+  company: NTI
+  license: MIT
+  min_ansible_version: 2.12
+  platforms:
+    - name: ubuntu
+      versions:
+      - jammy

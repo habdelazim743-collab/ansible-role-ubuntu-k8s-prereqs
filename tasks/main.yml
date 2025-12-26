@@ -1,0 +1,5 @@
+---
+# tasks file for ubuntu_k8s_prereqs
+- import_tasks: docker.yml
+- import_tasks: kubernetes.yml
+
